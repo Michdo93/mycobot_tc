@@ -1,0 +1,29 @@
+<launch>
+	#Camera Parameters
+	<!--<arg name="depth_module.depth_profile" default="640x480x6" />-->
+	<arg name="depth_module.depth_profile" default="480x270x6" />
+	<!--<arg name="rgb_camera.color_profile" default="640x480x6" />-->
+	<arg name="rgb_camera.color_profile" default="424x240x6" />
+	<arg name="pointcloud.enable" default="false" />
+	<arg name="enable_sync" default="false" />
+	<arg name="pointcloud.ordered_pc" default="false" />
+	<arg name="align_depth.enable" default="true" />
+	<arg name="enable_color" default="true" /> 
+	<arg name="clip_distance" default="0.7" />
+	<arg name="decimation_filter.enable" default="true" />
+	<arg name="spatial_filter.enable" default="true" />
+	<arg name="temporal_filter.enable" default="false" />
+	<arg name="camera_namespace" default="camera1" />
+	<arg name="camera_name" default="D435" />
+
+	#Camera Drivers
+	<include file="$(find-pkg-share realsense2_camera)/launch/rs_launch.py">
+		<arg name="depth_module.depth_profile" value="$(var depth_module.depth_profile)" />
+		<arg name="pointcloud.enable" value="$(var pointcloud.enable)" />
+		<arg name="clip_distance" value="$(var clip_distance)" />
+		<arg name="decimation_filter.enable" value="$(var decimation_filter.enable)" />
+		<arg name="spatial_filter.enable" value="$(var spatial_filter.enable)" />
+		<arg name="temporal_filter.enable" value="$(var temporal_filter.enable)" />
+	</include>
+
+</launch>
