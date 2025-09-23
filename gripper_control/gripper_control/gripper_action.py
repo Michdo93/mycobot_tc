@@ -20,7 +20,7 @@ class GripperActionServer(Node):
         )
         self.get_logger().info("Gripper Action Server is up and running!")
         
-        self.mc = MyCobot('/dev/ttyACM1',115200)
+        self.mc = MyCobot('/dev/ttyACM0',115200)
     
     async def execute_callback(self, goal_handle):
         #self.get_logger().info(f"Received goal: position={goal_handle.request.command.position}, max_effort={goal_handle.request.command.max_effort}")

@@ -1,0 +1,10 @@
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/uninstall.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/serial_uninstall.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/serial.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/test.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/edit_cache.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/rebuild_cache.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/list_install_components.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/install.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/install/local.dir
+/home/fastbot/ros2_ws/src/mycobot_tc/serial/build/CMakeFiles/install/strip.dir

@@ -201,11 +201,18 @@ def generate_launch_description():
         arguments=[robot_controller, "-c", "/controller_manager"],
     )
 
+    gripper_node = Node(
+        package="gripper_control",
+        executable="gripper_action_node",
+        output="both",
+    )
+
     nodes_to_start = [
         control_node,
         robot_state_publisher_node,
         joint_state_broadcaster_spawner,
         robot_traj_controller_spawner,
+        gripper_node,
     ]
 
     return LaunchDescription(declared_arguments + nodes_to_start)

@@ -1,0 +1,22 @@
+[Unit]
+Description=MyCobot Arm Service
+After=network.target
+Wants=network.target
+
+[Service]
+Type=exec
+User=fastbot
+Group=fastbot
+ExecStart=/home/fastbot/ros2_ws/src/mycobot_tc/launch_mycobotarm.sh
+WorkingDirectory=/home/fastbot
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment variables for the service
+Environment=HOME=/home/fastbot
+Environment=USER=fastbot
+
+[Install]
+WantedBy=multi-user.target
